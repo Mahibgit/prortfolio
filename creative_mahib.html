@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahib Sadman | Showcase</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes gradientFlow {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    .animated-gradient {
+      background: linear-gradient(-45deg, #1e3a8a, #9333ea, #14b8a6, #eab308);
+      background-size: 400% 400%;
+      animation: gradientFlow 12s ease infinite;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+      color: #fff;
+    }
+  </style>
+</head>
+<body class="text-white bg-gray-900">
+  <!-- Top Nav -->
+  <nav class="fixed top-0 left-0 w-full z-50 bg-gray-900 bg-opacity-80 backdrop-blur-md p-4 flex justify-between items-center">
+    <a href="landing_page.html" class="text-3xl font-extrabold text-white tracking-wider hover:text-purple-400 transition duration-300">Mahib Sadman</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="h-screen flex items-center justify-center text-center animated-gradient">
+    <div class="px-6">
+      <h1 class="text-6xl font-extrabold drop-shadow-lg">Welcome to My World 🌍</h1>
+      <p class="mt-4 text-xl text-white/90">Explore my creativity across design, content & storytelling</p>
+    </div>
+  </section>
+
+  <!-- Figma Designs Section -->
+  <section class="py-20 bg-gray-800 text-center">
+    <h2 class="section-title">🎨 Figma Designs</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-10">
+      <img src="figma1.png" alt="Figma Design 1" class="rounded-xl shadow-lg hover:scale-105 transition">
+      <img src="figma2.png" alt="Figma Design 2" class="rounded-xl shadow-lg hover:scale-105 transition">
+      <img src="figma3.png" alt="Figma Design 3" class="rounded-xl shadow-lg hover:scale-105 transition">
+    </div>
+  </section>
+
+  <!-- Work Designs Section -->
+  <section class="py-20 bg-gradient-to-br from-gray-900 to-black text-center">
+    <h2 class="section-title">🛠️ Work Designs</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-10">
+      <img src="work1.png" alt="Work Design 1" class="rounded-xl shadow-lg hover:rotate-2 hover:scale-105 transition duration-300">
+      <img src="work2.png" alt="Work Design 2" class="rounded-xl shadow-lg hover:-rotate-2 hover:scale-105 transition duration-300">
+      <img src="work3.png" alt="Work Design 3" class="rounded-xl shadow-lg hover:scale-110 transition duration-300">
+    </div>
+  </section>
+
+  <!-- Photography Section -->
+  <section class="py-20 bg-gray-800 text-center">
+    <h2 class="section-title">📸 Photography</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-10">
+      <img src="photo1.jpg" alt="Photography 1" class="rounded-xl hover:grayscale hover:scale-105 transition duration-300">
+      <img src="photo2.jpg" alt="Photography 2" class="rounded-xl hover:grayscale hover:scale-105 transition duration-300">
+      <img src="photo3.jpg" alt="Photography 3" class="rounded-xl hover:grayscale hover:scale-105 transition duration-300">
+    </div>
+  </section>
+
+  <!-- YouTube Section -->
+  <section class="py-20 bg-gradient-to-t from-black to-gray-800 text-center">
+    <h2 class="section-title">🎥 YouTube Videos</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-10">
+      <iframe class="rounded-xl w-full h-64" src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" allowfullscreen></iframe>
+      <iframe class="rounded-xl w-full h-64" src="https://www.youtube.com/embed/YOUR_VIDEO_ID" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- Other Works Section -->
+  <section class="py-20 bg-gray-900 text-center">
+    <h2 class="section-title">🧩 Other Cool Stuff</h2>
+    <p class="text-white/80 max-w-2xl mx-auto">Here’s a mix of creative experiments, cool mini projects, and digital expressions I’ve explored.</p>
+    <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-8 px-10">
+      <img src="other1.png" alt="Other Work 1" class="rounded-xl hover:scale-105 transition">
+      <img src="other2.png" alt="Other Work 2" class="rounded-xl hover:scale-105 transition">
+      <img src="other3.png" alt="Other Work 3" class="rounded-xl hover:scale-105 transition">
+    </div>
+  </section>
+
+  <!-- Games Section -->
+  <section class="py-20 bg-gray-800 text-center">
+    <h2 class="section-title">🎮 Games I've Built</h2>
+    <p class="text-white/80 max-w-2xl mx-auto mb-10">Here are some fun games I've developed — play, explore, and enjoy!</p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 px-10">
+      <div class="bg-gray-900 rounded-xl shadow-xl hover:scale-105 transition duration-300 p-6">
+        <img src="game1.jpg" alt="Game 1" class="w-full h-48 object-cover rounded-md mb-4">
+        <h3 class="text-lg font-bold">Uno Tournament Match</h3>
+        <p class="text-sm text-white/70 mt-2">A fun web-based version of the classic Uno card game. Invite friends and compete in exciting multiplayer rounds!</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl shadow-xl hover:scale-105 transition duration-300 p-6">
+        <img src="game2.jpg" alt="Game 2" class="w-full h-48 object-cover rounded-md mb-4">
+        <h3 class="text-lg font-bold">Memory Flip Challenge</h3>
+        <p class="text-sm text-white/70 mt-2">Match the pairs with this visually appealing memory game built using HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl shadow-xl hover:scale-105 transition duration-300 p-6">
+        <img src="game3.jpg" alt="Game 3" class="w-full h-48 object-cover rounded-md mb-4">
+        <h3 class="text-lg font-bold">Color Guess</h3>
+        <p class="text-sm text-white/70 mt-2">A JavaScript-powered color guessing game where players challenge their eyes and logic to pick the correct shade.</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl shadow-xl hover:scale-105 transition duration-300 p-6">
+        <img src="game4.jpg" alt="Game 4" class="w-full h-48 object-cover rounded-md mb-4">
+        <h3 class="text-lg font-bold">Tic Tac Toe</h3>
+        <p class="text-sm text-white/70 mt-2">Classic Tic Tac Toe with a clean, minimal UI — play against your friend or challenge the computer!</p>
+      </div>
+      <div class="bg-gray-900 rounded-xl shadow-xl hover:scale-105 transition duration-300 p-6">
+        <img src="game5.jpg" alt="Game 5" class="w-full h-48 object-cover rounded-md mb-4">
+        <h3 class="text-lg font-bold">Snake Game</h3>
+        <p class="text-sm text-white/70 mt-2">Retro snake fun! A pixel-style snake game that tests your speed and strategy, built in pure JavaScript.</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

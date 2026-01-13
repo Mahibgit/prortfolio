@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahib Sadman - Whoa! You Found Me?</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        .btn {
+            position: relative;
+            padding: 15px 30px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: white;
+            background: linear-gradient(45deg, #ff416c, #ff4b2b);
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(255, 65, 108, 0.7);
+            transition: all 0.3s ease-in-out;
+            animation: pulse 1.5s infinite;
+        }
+        .btn:hover {
+            transform: rotate(-3deg) scale(1.2);
+            box-shadow: 0 0 25px rgba(255, 75, 43, 0.9);
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        .image-container img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.7);
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }  
+    </style>
+</head>
+<body>
+    <video autoplay muted loop class="absolute object-cover w-full h-full">
+        <source src="backgroud-video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <div class="relative flex flex-col items-center justify-center h-screen px-6 text-center text-white bg-black bg-opacity-50">
+        <div class="mb-4 image-container">
+            <img src="profile-pic.png" alt="Mahib Sadman">
+        </div>
+        <h1 class="text-5xl font-extrabold md:text-7xl">Whoa! You Actually Found Me?</h1>
+        <p class="max-w-2xl mt-6 text-xl md:text-3xl">So, what’s the deal? Are you here to hire me? Collaborate? Stalk me? Or just clicked something random and ended up in my universe? No worries, I won’t judge… much! 😉</p>
+        <a href="landing_page.html" class="mt-8 btn">Dare to Know More?</a>
+    </div>
+</body>
+</html>
